@@ -1,38 +1,42 @@
-.App {
-  text-align: center;
-}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+:root {
+  --bg-color: white;
+  --text-color: black;
+  --border-color: #ccc;
+  --card-bg: white;
+  --menu-bg: #f9f9f9;
+  --cart-bg: #fafafa;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.dark-mode {
+  --bg-color: #121212;
+  --text-color: white;
+  --border-color: #555;
+  --card-bg: #333;
+  --menu-bg: #1e1e1e;
+  --cart-bg: #2a2a2a;
+}
+.container {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  height: calc(100vh - 60px);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+button {
+  background-color: #ff5722;
   color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 8px 12px;
+  margin: 4px;
 }
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button:hover {
+  background-color: #e64a19;
 }
