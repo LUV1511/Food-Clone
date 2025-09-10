@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Food-Clone/static/css/main.fd0f2855.css",
+    "main.js": "/Food-Clone/static/js/main.e16766cf.js",
+    "index.html": "/Food-Clone/index.html",
+    "main.fd0f2855.css.map": "/Food-Clone/static/css/main.fd0f2855.css.map",
+    "main.e16766cf.js.map": "/Food-Clone/static/js/main.e16766cf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fd0f2855.css",
+    "static/js/main.e16766cf.js"
+  ]
+}
